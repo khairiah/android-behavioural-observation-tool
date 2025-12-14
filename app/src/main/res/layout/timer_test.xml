@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:cardview="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:gravity="bottom|top"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/app_bar"
+
+
+        layout="@layout/app_bar" />
+
+    <!-- Top CardView Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:paddingRight="10dp">
+
+        <!-- Top CardView -->
+        <android.support.v7.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/card_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10dp"
+
+            card_view:cardCornerRadius="4dp"
+            card_view:cardUseCompatPadding="true"
+            card_view:contentPaddingBottom="@dimen/activity_vertical_margin"
+            card_view:contentPaddingLeft="20dp"
+            card_view:contentPaddingRight="20dp"
+            card_view:contentPaddingTop="20dp"
+            android:layout_marginTop="7dp">
+
+            <!-- Timer Text -->
+            <TextView
+                android:id="@+id/timerView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="top|center"
+                android:layout_marginTop="40dp"
+                android:text="0:00"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <!-- Interval text -->
+            <TextView
+                android:id="@+id/tvIntervalCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="top|center"
+                android:layout_marginTop="80dp"
+                android:text="Interval: 0"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:textSize="15dp"
+                android:singleLine="false" />
+
+            <!--Current process text-->
+            <TextView
+                android:id="@+id/tvCapture"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:text="Current Process"
+                android:textAlignment="center"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:textSize="25sp" />
+
+            <!-- Divider -->
+
+            <!-- Top layout lower section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"    
+                android:layout_marginTop="110dp"
+                android:gravity="center|bottom"
+                android:orientation="horizontal">
+
+                <!-- Top layout lower section start button -->
+                <Button
+                    android:id="@+id/btnStart"
+                    android:layout_width="130dp"
+                    android:layout_height="60dp"
+                    android:layout_marginRight="20dp"
+                    android:background="@drawable/button_selector"
+                    android:text="Start"
+                    android:textColor="#ffffffff" />
+
+                <!-- Top layout lower section flag button -->
+                <Button
+                    android:id="@+id/btnFlag"
+                    android:layout_width="130dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/button_selector2"
+                    android:padding="10dp"
+                    android:text="Flag Count: 0"
+                    android:textColor="#ffffffff" />
+
+            </LinearLayout>
+            <!-- End of Lower section CardView -->
+        </android.support.v7.widget.CardView>
+        <!-- End of Top CardView -->
+    </LinearLayout>
+    <!-- End of Top CardView Layout -->
+
+    <!-- ====================================================================================== -->
+    <!-- Middle section -->
+
+
+    <!-- Conditions card-->
+
+    <!-- Lower CardView Layout -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="290dp"
+        android:paddingRight="10dp"
+        android:orientation="vertical"
+        android:id="@+id/linearLayout">
+
+        <!-- Top CardView -->
+        <android.support.v7.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="208dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10dp"
+            card_view:cardCornerRadius="4dp"
+            card_view:cardUseCompatPadding="true"
+            card_view:contentPaddingBottom="@dimen/activity_vertical_margin"
+            card_view:contentPaddingLeft="20dp"
+            card_view:contentPaddingRight="20dp"
+            android:layout_marginTop="2dp">
+
+            <!-- Divider -->
+
+            <!--beginning of engagemnent-->
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="vertical"
+                android:id="@+id/mainEngagement">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="201dp"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:id="@+id/engagementButtons">
+
+                <com.example.deosfriend.design.VerticalTextView
+                    style="@style/verticalTextStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:gravity="bottom|right"
+                    android:text="ENGAGEMENT"
+                    android:id="@+id/engagementText"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="9dp" />
+
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <Button
+                        android:id="@+id/btnAE"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:text="Active\n Engagement"
+                        android:onClick=""
+                        android:textColor="#ffffffff"
+                        android:textSize="17dp"
+                        android:layout_alignTop="@+id/btnPE"
+                        android:layout_toStartOf="@+id/btnPNE" />
+
+                    <Button
+                        android:id="@+id/btnPE"
+                        android:layout_toRightOf="@+id/btnAE"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:paddingLeft="10dp"
+                        android:text="Passive\nEngagement"
+                        android:textColor="#ffffffff"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:layout_marginTop="12dp"
+                        android:textSize="17dp" />
+
+                    <Button
+                        android:id="@+id/btnANE"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:text="Active Non\nEngagement"
+                        android:textColor="#ffffffff"
+                        android:textSize="17dp"
+                        android:layout_alignTop="@+id/btnPNE"
+                        android:layout_alignParentStart="true" />
+
+                    <Button
+                        android:id="@+id/btnPNE"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:text="Passive Non\nEngagement"
+                        android:layout_below="@+id/btnPE"
+                        android:layout_toRightOf="@+id/btnANE"
+                        android:textColor="#ffffffff"
+                        android:layout_marginLeft="20dp"
+                        android:textSize="17dp" />
+
+                </RelativeLayout>
+
+
+            </LinearLayout>
+            </LinearLayout>
+
+
+            <!--CONDITIONS-->
+
+
+            <!--end of engagement-->
+
+        </android.support.v7.widget.CardView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="511dp"
+        android:paddingRight="10dp"
+        android:orientation="vertical"
+        android:id="@+id/linearlayout2">
+
+    <!-- Top CardView -->
+    <android.support.v7.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginLeft="10dp"
+        card_view:cardCornerRadius="4dp"
+        card_view:cardUseCompatPadding="true"
+        card_view:contentPaddingBottom="@dimen/activity_vertical_margin"
+        card_view:contentPaddingLeft="20dp"
+        card_view:contentPaddingRight="20dp"
+        android:layout_marginTop="2dp"
+        android:id="@+id/vard2">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@+id/mainCondition">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="187dp"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:id="@+id/conditionButtons">
+
+                <com.example.deosfriend.design.VerticalTextView
+                    style="@style/verticalTextStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:gravity="bottom|right"
+                    android:text="CONDITION"
+                    android:id="@+id/conditionText"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginRight="9dp" />
+
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <Button
+                        android:id="@+id/btnAdult"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:onClick="adultClick"
+                        android:text="Adult"
+                        android:textColor="#ffffffff"
+                        android:layout_marginBottom="20dp"
+                        android:layout_marginTop="12dp"
+                        android:textSize="17dp" />
+
+                    <Button
+                        android:id="@+id/btnPeer"
+                        android:layout_toRightOf="@+id/btnAdult"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:paddingLeft="10dp"
+                        android:text="Peer"
+                        android:textColor="#ffffffff"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:layout_marginTop="12dp"
+                        android:textSize="17dp" />
+
+                    <Button
+                        android:id="@+id/btnMaterial"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:layout_below="@+id/btnAdult"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:text="Material"
+                        android:textColor="#ffffffff"
+                        android:textSize="17dp" />
+
+                    <Button
+                        android:id="@+id/btnPhysical"
+                        android:layout_width="200dp"
+                        android:layout_height="74dp"
+                        android:background="@drawable/button_selector"
+                        android:padding="5dp"
+                        android:text="Physical Prompt"
+                        android:layout_below="@+id/btnPeer"
+                        android:layout_toRightOf="@+id/btnMaterial"
+                        android:textColor="#ffffffff"
+                        android:layout_marginLeft="20dp"
+                        android:textSize="17dp" />
+
+                </RelativeLayout>
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+    </android.support.v7.widget.CardView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:paddingRight="10dp"
+        android:layout_below="@+id/linearlayout2">
+
+        <android.support.v7.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="191dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="15dp"
+            card_view:cardCornerRadius="4dp"
+            card_view:cardUseCompatPadding="true"
+            card_view:contentPaddingBottom="@dimen/activity_vertical_margin"
+            card_view:contentPaddingLeft="20dp"
+            card_view:contentPaddingRight="20dp"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:id="@+id/ff">
+
+                <TextView
+                    android:id="@+id/tvCurrentChild"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Observing:"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="#ff000000"
+                    android:textSize="17dp"
+                    android:layout_marginTop="2dp" />
+
+                <!--Current status text-->
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Status:"
+                    android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:textColor="#ff000000"
+                    android:textSize="17sp" />
+
+                <!--Start time text-->
+                <TextView
+                    android:id="@+id/tvStartTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Start Time:"
+                    android:textColor="#ff000000"
+                    android:textSize="17sp" />
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:id="@+id/tvSession"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Session Number: "
+                        android:textAppearance="?android:attr/textAppearanceMedium"
+                        android:textColor="#ff000000"
+                        android:textSize="17sp" />
+
+
+                </LinearLayout>
+                <!-- Divider -->
+
+                <!-- Back Button -->
+
+                <Button
+                    android:background="@android:color/black"
+                    android:id="@+id/btnBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:height="55dp"
+                    android:width="90dp"
+                    android:onClick="onClick_Back"
+                    android:text="Back"
+                    android:textColor="#ffffffff"
+                    android:layout_marginBottom="38dp"
+                    android:layout_marginLeft="245dp"
+                    android:layout_gravity="right"
+                    android:textSize="12dp" />
+
+                <Button
+                    android:id="@+id/btnTest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:height="60dp"
+                    android:width="90dp"
+                    android:background="@drawable/button_selector"
+                    android:onClick="onClick_Test"
+                    android:text="Test"
+                    android:textColor="#ffffffff"
+                    android:layout_marginTop="10dp"
+                    android:visibility="gone"/>
+
+                <!--Current session number text-->
+
+                <!--Current status text-->
+
+                <!--Start time text-->
+
+                <!--Current child text-->
+
+                <!--Current status text-->
+
+                <!--Start time text-->
+
+                <!--Current session number text-->
+
+                <!-- Divider -->
+
+                <!-- Back Button -->
+                <!--<Button
+                    android:id="@+id/btnBack"
+                    android:layout_width="116dp"
+                    android:layout_height="33dp"
+                    android:height="42dp"
+                    android:paddingBottom="10dp"
+                    android:width="90dp"
+                    android:background="@drawable/button_selector"
+                    android:onClick="onClick_Back"
+                    android:text="Back"
+                    android:textColor="#ffffffff"
+                    android:layout_marginBottom="40dp"
+                    android:textSize="12dp" /> -->
+
+            </LinearLayout>
+        </android.support.v7.widget.CardView>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New"
+        android:id="@+id/textDemo"
+        android:layout_below="@+id/linearLayout"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="141dp"
+        android:visibility="visible" />
+
+</RelativeLayout>

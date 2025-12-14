@@ -1,0 +1,326 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="fill_parent"
+    android:layout_weight="1"
+    android:background="#FAFAFA"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FAFAFA"
+        android:weightSum="1"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/app_bar"
+            layout="@layout/app_bar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FAFAFA"
+            android:orientation="vertical"
+            android:paddingLeft="40dp"
+            android:paddingRight="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:text="Name of Child"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbName"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter name"
+                android:inputType="textPersonName"
+                android:typeface="sans" />
+
+            <TextView
+                android:id="@+id/tvGender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text = "Gender of Child"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginTop="10dp" />
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/rbFemale"
+                android:layout_toEndOf="@+id/btnList"
+                android:onClick="onClick_rbMale"
+                android:text="Male" />
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignEnd="@+id/tbAge"
+                android:layout_below="@+id/tbAge"
+                android:onClick="onClick_rbFemale"
+                android:text="Female" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Primary Diagnosis"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbPriDi"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter field"
+                android:inputType="text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Secondary Diagnosis"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbSecDi"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter field"
+                android:inputType="text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Remarks (optional)"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:id="@+id/lb_remarks" />
+
+            <EditText
+                android:id="@+id/tbRemarks"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter remarks"
+                android:inputType="text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Observer"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbInspector"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter observer's name"
+                android:inputType="text" />
+
+            <!--Added radio buttons to indicate primary and secondary coder -->
+
+            <RadioGroup xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <RadioButton android:id="@+id/rbPrimary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Primary coder"
+                    android:onClick="onRBPrimary"/>
+                <RadioButton android:id="@+id/rbSecondary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Secondary Coder"
+                    android:onClick="onRBSecondary"/>
+            </RadioGroup>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Venue"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbVenue"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter venue"
+                android:inputType="text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Activity"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbActivity"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter activity"
+                android:inputType="text" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="No. of teachers/teacher assistance/domestic helpers "
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:id="@+id/lb_adults" />
+
+            <EditText
+                android:id="@+id/tbNoAdults"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter field"
+                android:inputType="number" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="No. of Children"
+                android:textColor="#000000"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/tbNoChildren"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter field"
+                android:inputType="number" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/btnCreate"
+                android:layout_alignEnd="@+id/rbFemale"
+                android:onClick="onClick_Delete"
+                android:text="Delete"
+                android:visibility="gone"
+                 />
+
+            <Button
+                android:id="@+id/btnList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/btnView"
+                android:layout_alignStart="@+id/btnView"
+                android:layout_marginTop="15dp"
+                android:background="#2196F3"
+                android:onClick="onClick_List"
+                android:text="List"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_alignStart="@+id/tvTabs"
+                android:layout_marginBottom="50dp"
+                android:onClick="onClick_View"
+                android:text="View"
+                android:visibility="gone" />
+
+            <!--
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp">
+
+            <CheckBox
+                android:id="@+id/cbSession1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Session 1"
+                android:textSize="20sp" />
+
+            <Spinner
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/spinner"
+                android:layout_weight="1" />
+
+            <CheckBox
+                android:id="@+id/cbSession2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Session 2"
+                android:textSize="20sp" />
+
+            <Spinner
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/spinner2"
+                android:layout_weight="1" />
+
+            <CheckBox
+                android:id="@+id/cbSession3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Session 3"
+                android:textSize="20sp" />
+
+            <CheckBox
+                android:id="@+id/cbSession4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Session 4"
+                android:textSize="20sp" />
+
+        </LinearLayout>-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FAFAFA"
+            android:gravity="center|bottom"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btnCreate"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal|center"
+                android:background="@drawable/a_mybutton"
+                android:onClick="onClick_Create"
+                android:text="Submit"
+                android:textColor="#ffffffff"
+                android:layout_marginBottom="12dp" />
+
+        </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
